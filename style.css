@@ -1,0 +1,96 @@
+body {
+    text-align: center;
+}
+
+hr {
+    width: 70%;
+}
+
+#board {
+    height: 400px;
+    width: 400px;
+    background-color: rgb(228, 204, 204);
+    border: 5px solid rgb(82, 81, 81);
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto;
+
+}
+
+.tile {
+    height: 90px;
+    width: 90px;
+    border: 5px solid #bbada0;
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.x2 {
+    color: rgb(56, 56, 56);
+    background-color: rgb(220, 220, 220);
+}
+
+.x4 {
+    color: rgb(56, 56, 56);
+    background-color: rgb(169, 169, 169);
+}
+
+.x8 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(147, 92, 81);
+}
+
+.x16 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(159, 77, 60);
+}
+
+.x32 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(151, 63, 46);
+}
+
+.x64 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(146, 60, 43);
+}
+
+.x128 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(151, 59, 40);
+}
+
+.x256 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(150, 108, 59);
+}
+
+.x512 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(150, 108, 59);
+}
+
+.x1024 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(150, 108, 59);
+}
+
+.x2048 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(150, 108, 59);
+}
+
+.x4096 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(134, 50, 33);
+}
+
+.x8192 {
+    color: rgb(255, 255, 255);
+    background-color: rgb(133, 54, 39);
+}
